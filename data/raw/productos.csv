@@ -1,0 +1,13 @@
+id_producto,nombre,categoria,precio_unitario
+101,"Notebook 14""",Tecnología,549990
+102,Mouse inalámbrico,Tecnología,19990
+103,Teclado mecánico,Tecnología,49990
+104,"Monitor 24""",Tecnología,129990
+105,Silla ergonómica,Oficina,189990
+106,Escritorio,Oficina,149990
+107,Cafetera,Hogar,39990
+108,Aspiradora,Hogar,89990
+109,Lámpara LED,Hogar,14990
+110,Mochila,Accesorios,29990
+111,Audífonos,Tecnología,34990
+112,Impresora,Tecnología,99990
