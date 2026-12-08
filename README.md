@@ -81,4 +81,4 @@ Python 3.12 · Pandas · SQLite · SQL · Docker · pytest
 
 ## Autor
 
-Jonathan Huenuanca — Ingeniero en Informática (INACAP), Analista / Ingeniero de Datos Jr.
+J.A.H.P Analista / Ingeniero de Datos Jr.
