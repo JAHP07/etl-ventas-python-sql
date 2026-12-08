@@ -77,8 +77,9 @@ docker run --rm -v "$PWD/data:/app/data" etl-ventas
 
 ## Tecnologías
 
-Python 3.12 · Pandas · SQLite · SQL · Docker · pytest
+Python 3.15 · Pandas · SQLite · SQL · Docker · pytest
 
 ## Autor
 
 J.A.H.P Analista / Ingeniero de Datos Jr.
+
